@@ -125,11 +125,11 @@
         {
           "name": "url_launcher_android_release-1.0-javadoc.jar",
           "url": "url_launcher_android_release-1.0-javadoc.jar",
-          "size": 332748,
-          "sha512": "433a0db11571b186b8ed1346bc686a2df8c9d197bed3a00cc32359b577ff6d2816a60062b05ff423e516e033e14296547875294d3f62e1535353815de80a28e2",
-          "sha256": "27fa586a9f0e7753c73b9b2e340730656cee67d80e3a0cece9bcd23bdfc86645",
-          "sha1": "c2394ebaa21bcdd3890cb18cf1b5bd7e029b5fd8",
-          "md5": "40a3eafde9c17fb8b265c0f06d1540f1"
+          "size": 332749,
+          "sha512": "871ad69c9ab1b3149436e4f789b79d567bb08853be89128dd70f5aa40ab7578a7677302fb001bcbec745b83d4dda438e8c40c1d510135a2ec6ab8e506db3237d",
+          "sha256": "3dc7070a937ca3429349968c65fd119fbc21c9a6f64fa6e9f22a82380ba1aa03",
+          "sha1": "ecc33632d68fa4e65a20c743be8148bf864a5316",
+          "md5": "d46d67e3d5562f8f86416207afdff780"
         }
       ]
     }
